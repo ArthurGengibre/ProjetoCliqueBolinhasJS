@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clicker de Bolinhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div>
+        Pontos: <span id="pontos">0</span>
+        <small class="info" id="limite"></small>
+    </div>
+
+    <div>
+        <h2>==/Loja de Upgrades/==</h2>
+
+        <div>
+            <h3>Combo Multi-Clique</h3>
+            <p>Clica +1 do mesmo tipo (Atual: <span id="combo-atual">1</span>)</p>
+            <button id="btn-combo">Comprar (500 pts)</button>
+        </div>
+
+        <div>
+            <h3>Multiplicador</h3>
+            <p>Multiplicador pontos (Atual: <span id="mult-atual">1x</span>)</p>
+            <button id="btn-mult">Comprar (1000 pts)</button>
+        </div>
+    </div>
+
+    <!-- Aba das bolinhas (fica embaixo da loja) -->
+    <div class="arena" id="arena"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
